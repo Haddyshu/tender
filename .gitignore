@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+uploads/*
+!uploads/.gitkeep
+generated/*
+!generated/.gitkeep
+.env
+.env.local
+.vscode/
+.idea/
+frontend/node_modules/
+frontend/dist/
+backend/generated/
+backend/node_modules/
+backend/dist/
